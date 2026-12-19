@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rince Jose — AI Systems & Low-Level Engineer</title>
+    <title>Rince Jose — AI Systems &amp; Low-Level Engineer</title>
     <meta name="description" content="Personal portfolio of Rince Jose. Specializing in high-performance GPU computing (CUDA/Hopper), TinyML on microcontrollers (ESP32-S3), and neural rendering systems." />
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,112 +28,124 @@
     </style>
   </head>
 
-  <body class="bg-[#FAF7F2] text-stone-900 w-full max-w-3xl mx-auto px-5 md:px-0 pb-16 antialiased selection:bg-amber-100 selection:text-stone-900">
+  <body class="bg-white text-slate-900 w-full max-w-6xl mx-auto px-6 md:px-10 pb-16 antialiased selection:bg-blue-100 selection:text-slate-900">
     <!-- Navigation -->
-    <nav class="flex justify-between items-center py-8 border-b border-stone-200/80">
+    <nav class="flex justify-between items-center py-7 border-b border-slate-200">
       <div>
-        <a href="index.html" class="font-serif text-2xl font-bold tracking-tight text-stone-900 hover:text-amber-800 transition">
+        <a href="index.html" class="font-serif text-2xl font-bold tracking-tight text-slate-900 hover:text-blue-700 transition">
           Rince Jose
         </a>
-        <p class="text-xs text-stone-500 font-mono mt-0.5">Bengaluru, India</p>
+        <p class="text-xs text-slate-500 font-mono mt-0.5">Bengaluru, India</p>
       </div>
       <div class="flex gap-6 text-sm font-medium">
-        <a href="index.html" class="text-amber-800 border-b border-amber-800 pb-0.5">Home</a>
-        <a href="projects.html" class="text-stone-600 hover:text-amber-800 transition">Projects</a>
-        <a href="https://github.com/chalarince-pixel" target="_blank" rel="noopener noreferrer" class="text-stone-600 hover:text-amber-800 transition flex items-center gap-1">
+        <a href="index.html" class="text-blue-700 border-b-2 border-blue-700 pb-0.5">Home</a>
+        <a href="projects.html" class="text-slate-600 hover:text-blue-700 transition">Projects</a>
+        <a href="https://github.com/chalarince-pixel" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-blue-700 transition flex items-center gap-1">
           GitHub <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
         </a>
       </div>
     </nav>
 
-    <!-- Hero / Intro -->
-    <section class="mt-10 space-y-4">
-      <h1 class="font-serif text-3xl md:text-4xl leading-tight font-normal text-stone-900">
-        Hi, I’m <span class="font-bold italic text-amber-900">Rince</span> — an AI Systems & Low-Level Engineer.
-      </h1>
+    <!-- Hero + Connect Row -->
+    <section class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Intro -->
+      <div class="lg:col-span-8 space-y-4">
+        <h1 class="font-serif text-3xl md:text-5xl leading-[1.15] font-normal text-slate-900">
+          Hi, I’m <span class="font-bold italic text-blue-800">Rince</span> — an AI Systems &amp; Low-Level Engineer.
+        </h1>
 
-      <p class="text-lg text-stone-700 leading-relaxed">
-        I build high-performance deep learning infrastructure across the hardware spectrum — from custom 
-        <span class="font-medium text-stone-900 bg-stone-100 px-1.5 py-0.5 rounded border border-stone-200 font-mono text-sm">CUDA kernels on NVIDIA Hopper</span>
-        down to <span class="font-medium text-stone-900 bg-stone-100 px-1.5 py-0.5 rounded border border-stone-200 font-mono text-sm">~110 µs INT8 micro-inference</span>
-        on bare-metal microcontrollers (ESP32-S3).
-      </p>
+        <p class="text-base md:text-lg text-slate-700 leading-relaxed max-w-3xl">
+          I build high-performance deep learning infrastructure across the hardware spectrum — from custom
+          <span class="font-medium text-slate-900 bg-slate-50 px-1.5 py-0.5 rounded border border-slate-200 font-mono text-sm">CUDA kernels on NVIDIA Hopper</span>
+          down to <span class="font-medium text-slate-900 bg-slate-50 px-1.5 py-0.5 rounded border border-slate-200 font-mono text-sm">~110 µs INT8 micro-inference</span>
+          on bare-metal microcontrollers (ESP32-S3).
+        </p>
 
-      <p class="text-stone-600 leading-relaxed">
-        My focus is on hardware-software co-design: maximizing arithmetic throughput, exploiting asynchronous memory engines (TMA/DSM), and stripping away runtime overheads for edge and datacenter silicon.
-      </p>
+        <p class="text-sm md:text-base text-slate-600 leading-relaxed max-w-3xl">
+          My focus is on hardware-software co-design: maximizing arithmetic throughput, exploiting asynchronous memory engines (TMA/DSM), and stripping away runtime overheads for edge and datacenter silicon.
+        </p>
+      </div>
+
+      <!-- Connect Panel -->
+      <aside class="lg:col-span-4 p-5 rounded-xl bg-slate-50 border border-slate-200 space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="text-xs uppercase tracking-wider font-mono font-semibold text-slate-500">Connect</span>
+          <span class="flex items-center gap-1.5 text-[11px] font-mono text-emerald-700">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Available
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <a
+            href="https://github.com/chalarince-pixel"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-center gap-1.5 text-sm text-slate-700 hover:text-slate-950 font-medium px-3 py-2 rounded-lg bg-white border border-slate-200 hover:border-blue-300 transition shadow-xs"
+          >
+            <svg viewBox="0 0 16 16" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.66 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.39 6.01 13.72C4 14.09 3.48 13.23 3.32 12.78C3.23 12.55 2.84 11.84 2.5 11.65C2.22 11.5 1.82 11.13 2.49 11.12C3.12 11.11 3.57 11.7 3.72 11.94C4.44 13.15 5.59 12.81 6.05 12.6C6.12 12.08 6.33 11.73 6.56 11.53C4.78 11.33 2.92 10.64 2.92 7.58C2.92 6.71 3.23 5.99 3.74 5.43C3.66 5.23 3.38 4.41 3.82 3.31C3.82 3.31 4.49 3.1 6.02 4.13C6.66 3.95 7.34 3.86 8.02 3.86C8.7 3.86 9.38 3.95 10.02 4.13C11.55 3.09 12.22 3.31 12.22 3.31C12.66 4.41 12.38 5.23 12.3 5.43C12.81 5.99 13.12 6.7 13.12 7.58C13.12 10.65 11.25 11.33 9.47 11.53C9.76 11.78 10.01 12.26 10.01 13.01C10.01 14.08 10 14.94 10 15.21C10 15.42 10.15 15.67 10.55 15.59C13.71 14.53 16 11.53 16 8C16 3.58 12.42 0 8 0Z" />
+            </svg>
+            GitHub
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/rince-jose-823809a0/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-center gap-1.5 text-sm text-slate-700 hover:text-blue-700 font-medium px-3 py-2 rounded-lg bg-white border border-slate-200 hover:border-blue-300 transition shadow-xs"
+          >
+            <svg viewBox="0 0 256 256" fill="#0A66C2" class="w-4 h-4 shrink-0" aria-hidden="true">
+              <path d="M218.123 218.127h-37.931v-59.403c0-14.165-.253-32.4-19.728-32.4-19.756 0-22.779 15.434-22.779 31.369v60.43h-37.93V95.967h36.413v16.694h.51a39.907 39.907 0 0 1 35.928-19.733c38.445 0 45.533 25.288 45.533 58.186l-.016 67.013ZM56.955 79.27c-12.157.002-22.014-9.852-22.016-22.009-.002-12.157 9.851-22.014 22.008-22.016 12.157-.003 22.014 9.851 22.016 22.008A22.013 22.013 0 0 1 56.955 79.27m18.966 138.858H37.95V95.967h37.97v122.16ZM237.033.018H18.89C8.58-.098.125 8.161-.001 18.471v219.053c.122 10.315 8.576 18.582 18.89 18.474h218.144c10.336.128 18.823-8.139 18.966-18.474V18.454c-.147-10.33-8.635-18.588-18.966-18.453" />
+            </svg>
+            LinkedIn
+          </a>
+
+          <a
+            href="https://huggingface.co/Chala19"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Open-source models on Hugging Face"
+            class="flex items-center justify-center gap-1.5 text-sm text-slate-700 hover:text-blue-700 font-medium px-3 py-2 rounded-lg bg-white border border-slate-200 hover:border-blue-300 transition shadow-xs"
+          >
+            <span aria-hidden="true" class="text-base leading-none">🤗</span>
+            Hugging Face
+          </a>
+
+          <a
+            href="https://www.instagram.com/rince.jose.official/?hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-center gap-1.5 text-sm text-slate-700 hover:text-blue-700 font-medium px-3 py-2 rounded-lg bg-white border border-slate-200 hover:border-blue-300 transition shadow-xs"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 shrink-0" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+            Instagram
+          </a>
+
+          <a
+            href="mailto:chalarince@gmail.com"
+            class="col-span-2 flex items-center justify-center gap-1.5 text-sm text-white hover:bg-blue-800 bg-blue-700 font-medium px-3 py-2 rounded-lg transition shadow-xs"
+          >
+            <i data-lucide="mail" class="w-4 h-4"></i> Email
+          </a>
+        </div>
+
+        <p class="text-xs font-mono text-slate-500 leading-relaxed pt-1 border-t border-slate-200">
+          Open to High-Performance Systems &amp; AI roles
+        </p>
+      </aside>
     </section>
 
-    <!-- Social & Contact Links -->
-    <div class="flex flex-wrap gap-3 mt-8 pt-4 items-center border-t border-stone-200/60">
-      <span class="text-xs uppercase tracking-wider font-mono text-stone-500 mr-1">Connect</span>
-
-      <a
-        href="https://github.com/chalarince-pixel"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="flex items-center gap-1.5 text-sm text-stone-700 hover:text-amber-800 font-medium px-3 py-1.5 rounded-md bg-stone-100/80 border border-stone-200 hover:border-amber-700/30 transition shadow-xs"
-      >
-        <i data-lucide="github" class="w-4 h-4"></i> GitHub
-      </a>
-
-      <a
-        href="https://www.linkedin.com/in/rince-jose-823809a0/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="flex items-center gap-1.5 text-sm text-stone-700 hover:text-amber-800 font-medium px-3 py-1.5 rounded-md bg-stone-100/80 border border-stone-200 hover:border-amber-700/30 transition shadow-xs"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
-          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-          <rect width="4" height="12" x="2" y="9"></rect>
-          <circle cx="4" cy="4" r="2"></circle>
-        </svg>
-        LinkedIn
-      </a>
-
-      <a
-        href="https://huggingface.co/Chala19"
-        target="_blank"
-        rel="noopener noreferrer"
-        title="Open-source models on Hugging Face"
-        class="flex items-center gap-1.5 text-sm text-stone-700 hover:text-amber-800 font-medium px-3 py-1.5 rounded-md bg-stone-100/80 border border-stone-200 hover:border-amber-700/30 transition shadow-xs"
-      >
-        <span aria-hidden="true" class="text-base leading-none">🤗</span> Hugging Face
-      </a>
-
-      <a
-        href="https://www.instagram.com/rince.jose.official/?hl=en"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="flex items-center gap-1.5 text-sm text-stone-700 hover:text-amber-800 font-medium px-3 py-1.5 rounded-md bg-stone-100/80 border border-stone-200 hover:border-amber-700/30 transition shadow-xs"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" aria-hidden="true">
-          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-          <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-        </svg>
-        Instagram
-      </a>
-
-      <a
-        href="mailto:chalarince@gmail.com"
-        class="flex items-center gap-1.5 text-sm text-stone-700 hover:text-amber-800 font-medium px-3 py-1.5 rounded-md bg-stone-100/80 border border-stone-200 hover:border-amber-700/30 transition shadow-xs"
-      >
-        <i data-lucide="mail" class="w-4 h-4"></i> Email
-      </a>
-
-      <span class="flex items-center gap-1.5 text-xs font-mono text-stone-500 w-full mt-1">
-        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-        Open to High-Performance Systems & AI roles
-      </span>
-    </div>
-
     <!-- Prior Employers Logo Strip -->
-    <section class="mt-10 pt-6 border-t border-stone-200/60">
-      <div class="text-[11px] uppercase tracking-wider font-mono text-stone-500 mb-4">Prior Employers</div>
-      <div class="flex flex-wrap items-center gap-x-7 gap-y-4">
+    <section class="mt-10 py-5 border-y border-slate-200 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="text-[11px] uppercase tracking-wider font-mono font-semibold text-slate-500 shrink-0">Prior Employers</div>
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
         <!-- HERE Technologies -->
-        <div class="flex items-center gap-2 text-stone-700 opacity-80 hover:opacity-100 transition group" title="HERE Technologies — R&amp;D GPU Lead Software Engineer">
+        <div class="flex items-center gap-2 text-slate-700 opacity-80 hover:opacity-100 transition group" title="HERE Technologies — R&amp;D GPU Lead Software Engineer">
           <img
             src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/here.svg"
             alt="HERE Technologies"
@@ -144,7 +156,7 @@
         </div>
 
         <!-- Enphase Energy -->
-        <div class="flex items-center text-stone-700 opacity-80 hover:opacity-100 transition group" title="Enphase Energy — R&amp;D Staff Engineer">
+        <div class="flex items-center text-slate-700 opacity-80 hover:opacity-100 transition group" title="Enphase Energy — R&amp;D Staff Engineer">
           <img
             src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Enphase_logo.svg"
             alt="Enphase Energy"
@@ -161,7 +173,7 @@
             aria-label="Airbus"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 9.5 24 5"
-            class="h-3.5 w-auto text-stone-700 group-hover:text-[#00205B] transition"
+            class="h-3.5 w-auto text-slate-700 group-hover:text-[#00205B] transition"
           >
             <title>Airbus</title>
             <path
@@ -172,7 +184,7 @@
         </div>
 
         <!-- Dassault Systèmes -->
-        <div class="flex items-center gap-2 text-stone-700 opacity-80 hover:opacity-100 transition group" title="Dassault Systèmes — R&amp;D Apps Developer">
+        <div class="flex items-center gap-2 text-slate-700 opacity-80 hover:opacity-100 transition group" title="Dassault Systèmes — R&amp;D Apps Developer">
           <img
             src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/dassaultsystemes.svg"
             alt="Dassault Systèmes"
@@ -183,50 +195,78 @@
         </div>
 
         <!-- Accenture -->
-        <div class="flex items-center gap-1.5 text-stone-700 opacity-80 hover:opacity-100 transition group" title="Accenture — R&amp;D Apps Developer">
+        <div class="flex items-center gap-1.5 text-slate-700 opacity-80 hover:opacity-100 transition group" title="Accenture — R&amp;D Apps Developer">
           <svg
             role="img"
             aria-hidden="true"
             viewBox="0 0 24 24"
-            class="h-3.5 w-3.5 text-stone-700 group-hover:text-[#A100FF] transition"
+            class="h-3.5 w-3.5 text-slate-700 group-hover:text-[#A100FF] transition"
           >
             <path fill="currentColor" d="m.66 16.95 13.242-4.926L.66 6.852V0l22.68 9.132v5.682L.66 24Z" />
           </svg>
           <span class="text-xs font-semibold tracking-tight lowercase">accenture</span>
         </div>
+
+        <!-- Continental -->
+        <div class="flex items-center gap-1.5 text-slate-700 opacity-80 hover:opacity-100 transition group" title="Continental Automotive R&amp;D">
+          <img
+            src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/continental.svg"
+            alt="Continental"
+            class="h-4 w-4 grayscale group-hover:grayscale-0 transition"
+            onerror="this.style.display='none'"
+          />
+          <span class="text-xs font-semibold tracking-tight">Continental</span>
+        </div>
+
+        <!-- AMT Health (Agada Medical Technologies) -->
+        <a
+          href="https://www.amthealth.in/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-1.5 text-slate-700 opacity-80 hover:opacity-100 transition group"
+          title="AMT Health — Agada Medical Technologies"
+        >
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop,q=95/YKbEbX0bVXtRyM2X/logo2-d957PpannRfgRXLn.png"
+            alt="AMT Health"
+            class="h-5 w-auto object-contain grayscale group-hover:grayscale-0 transition"
+            onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden')"
+          />
+          <span class="hidden text-xs font-semibold tracking-tight">AMT Health</span>
+        </a>
       </div>
     </section>
 
     <!-- Core Engineering Areas -->
-    <section class="mt-14">
-      <h2 class="font-serif text-2xl font-semibold mb-6 flex items-center gap-2">
-        <i data-lucide="cpu" class="w-5 h-5 text-amber-800"></i> Core Technical Focus
+    <section class="mt-12">
+      <h2 class="font-serif text-2xl font-semibold mb-5 flex items-center gap-2 text-slate-900">
+        <i data-lucide="cpu" class="w-5 h-5 text-blue-700"></i> Core Technical Focus
       </h2>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
         <!-- Area 1 -->
-        <div class="p-4 rounded-lg bg-white/60 border border-stone-200/80 shadow-xs space-y-2">
-          <div class="text-amber-800 font-mono text-xs uppercase tracking-wider font-semibold">01 // Compute</div>
-          <h3 class="font-semibold text-stone-900 text-base">GPU Kernel Engineering</h3>
-          <p class="text-xs text-stone-600 leading-relaxed">
+        <div class="p-5 rounded-xl bg-slate-50/70 border border-slate-200 space-y-2">
+          <div class="text-blue-700 font-mono text-xs uppercase tracking-wider font-semibold">01 // Compute</div>
+          <h3 class="font-semibold text-slate-900 text-base">GPU Kernel Engineering</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
             NVIDIA H100 (sm_90) GEMM optimization leveraging WGMMA, Tensor Memory Accelerator (TMA), and Distributed Shared Memory (DSM).
           </p>
         </div>
 
         <!-- Area 2 -->
-        <div class="p-4 rounded-lg bg-white/60 border border-stone-200/80 shadow-xs space-y-2">
-          <div class="text-amber-800 font-mono text-xs uppercase tracking-wider font-semibold">02 // Edge</div>
-          <h3 class="font-semibold text-stone-900 text-base">Microcontroller AI (TinyML)</h3>
-          <p class="text-xs text-stone-600 leading-relaxed">
+        <div class="p-5 rounded-xl bg-slate-50/70 border border-slate-200 space-y-2">
+          <div class="text-blue-700 font-mono text-xs uppercase tracking-wider font-semibold">02 // Edge</div>
+          <h3 class="font-semibold text-slate-900 text-base">Microcontroller AI (TinyML)</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
             ESP32-S3 SIMD/PIE coprocessor vector acceleration with esp-nn, INT8 quantization calibration, and sub-millisecond inference in FreeRTOS.
           </p>
         </div>
 
         <!-- Area 3 -->
-        <div class="p-4 rounded-lg bg-white/60 border border-stone-200/80 shadow-xs space-y-2">
-          <div class="text-amber-800 font-mono text-xs uppercase tracking-wider font-semibold">03 // Vision</div>
-          <h3 class="font-semibold text-stone-900 text-base">Neural Graphics & MPS</h3>
-          <p class="text-xs text-stone-600 leading-relaxed">
+        <div class="p-5 rounded-xl bg-slate-50/70 border border-slate-200 space-y-2">
+          <div class="text-blue-700 font-mono text-xs uppercase tracking-wider font-semibold">03 // Vision</div>
+          <h3 class="font-semibold text-slate-900 text-base">Neural Graphics &amp; MPS</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
             NeRFs, Signed Distance Fields (SDFs), and multi-view 3D human head geometry reconstruction accelerated on Apple Silicon Metal (MPS).
           </p>
         </div>
@@ -234,24 +274,53 @@
     </section>
 
     <!-- Industry Experience -->
-    <section class="mt-14">
-      <h2 class="font-serif text-2xl font-semibold mb-6 flex items-center gap-2">
-        <i data-lucide="briefcase" class="w-5 h-5 text-amber-800"></i> Industry Experience
+    <section class="mt-12">
+      <h2 class="font-serif text-2xl font-semibold mb-5 flex items-center gap-2 text-slate-900">
+        <i data-lucide="briefcase" class="w-5 h-5 text-blue-700"></i> Industry Experience
       </h2>
 
-      <div class="p-5 rounded-lg bg-white/70 border border-stone-200 shadow-xs space-y-3">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+      <div class="p-6 rounded-xl bg-slate-50/70 border border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-8 space-y-3">
           <div>
-            <h3 class="font-semibold text-lg text-stone-900">R&amp;D Lead — Autonomous Systems</h3>
-            <p class="text-xs text-amber-800 font-mono mt-0.5">Airbus · EU Clean Sky 2 (LPA DisCo)</p>
+            <h3 class="font-semibold text-xl text-slate-900">R&amp;D Lead — Autonomous Systems</h3>
+            <p class="text-xs text-blue-700 font-mono mt-1">Airbus · EU Clean Sky 2 (LPA DisCo)</p>
           </div>
-          <div class="flex items-center gap-2 shrink-0">
+
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Spearheaded computer vision strategy and architecture of an onboard autonomous SDK for the EU Clean Sky 2 Large Passenger Aircraft DISruptive COckpit (DisCo) demonstrator — leading custom CUDA kernel and memory-access optimizations to reduce end-to-end latency and improve processing throughput.
+          </p>
+
+          <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-600">
+            <span class="bg-white px-2.5 py-0.5 rounded border border-slate-200">Autonomous Systems</span>
+            <span class="bg-white px-2.5 py-0.5 rounded border border-slate-200">Computer Vision</span>
+            <span class="bg-white px-2.5 py-0.5 rounded border border-slate-200">CUDA Kernels</span>
+            <span class="bg-white px-2.5 py-0.5 rounded border border-slate-200">Clean Sky 2 · DisCo</span>
+          </div>
+
+          <div class="pt-3 border-t border-slate-200">
+            <a
+              href="https://arc.aiaa.org/doi/abs/10.2514/6.2024-2533"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="block text-xs text-slate-600 hover:text-blue-800 transition group leading-relaxed"
+            >
+              <span class="font-mono text-slate-500">Program Paper (contributor, not co-author):</span>
+              <span class="underline decoration-slate-300 group-hover:decoration-blue-700 ml-1">
+                Clean Sky 2 LPA DISruptive COckpit Large Aircraft demonstrator — AIAA SciTech Forum
+              </span>
+              <i data-lucide="arrow-up-right" class="inline-block w-3.5 h-3.5 ml-0.5 align-text-bottom opacity-50 group-hover:opacity-100 transition"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 lg:border-l lg:border-slate-200 lg:pl-6 flex flex-col gap-4">
+          <div class="p-4 rounded-lg bg-white border border-slate-200 flex items-center justify-center">
             <svg
               role="img"
               aria-label="Airbus"
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 9.5 24 5"
-              class="h-4 w-auto text-[#00205B]"
+              class="h-5 w-auto text-[#00205B]"
             >
               <title>Airbus</title>
               <path
@@ -260,76 +329,62 @@
               />
             </svg>
           </div>
-        </div>
-
-        <p class="text-sm text-stone-600 leading-relaxed">
-          Spearheaded computer vision strategy and architecture of an onboard autonomous SDK for the EU Clean Sky 2 Large Passenger Aircraft DISruptive COckpit (DisCo) demonstrator — leading custom CUDA kernel and memory-access optimizations to reduce end-to-end latency and improve processing throughput.
-        </p>
-
-        <div class="flex flex-wrap gap-2 text-xs font-mono text-stone-600">
-          <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">Autonomous Systems</span>
-          <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">Computer Vision</span>
-          <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">CUDA Kernels</span>
-          <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">Clean Sky 2 · DisCo</span>
-        </div>
-
-        <div class="pt-3 border-t border-stone-200/70">
-          <a
-            href="https://arc.aiaa.org/doi/abs/10.2514/6.2024-2533"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="block text-xs text-stone-600 hover:text-amber-900 transition group leading-relaxed"
-          >
-            <span class="font-mono text-stone-500">Program Paper (contributor, not co-author):</span>
-            <span class="underline decoration-stone-300 group-hover:decoration-amber-800 ml-1">
-              Clean Sky 2 LPA DISruptive COckpit Large Aircraft demonstrator — AIAA SciTech Forum
-            </span>
-            <i data-lucide="arrow-up-right" class="inline-block w-3.5 h-3.5 ml-0.5 align-text-bottom opacity-50 group-hover:opacity-100 transition"></i>
-          </a>
+          <dl class="space-y-2 text-xs font-mono">
+            <div class="flex justify-between gap-3">
+              <dt class="text-slate-500">Program</dt>
+              <dd class="text-slate-800 text-right">EU Clean Sky 2 · DisCo</dd>
+            </div>
+            <div class="flex justify-between gap-3">
+              <dt class="text-slate-500">Focus</dt>
+              <dd class="text-slate-800 text-right">Vision, SDK &amp; CUDA</dd>
+            </div>
+            <div class="flex justify-between gap-3">
+              <dt class="text-slate-500">Venue</dt>
+              <dd class="text-slate-800 text-right">AIAA SciTech Forum</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
 
     <!-- Featured Systems Projects -->
-    <section class="mt-14">
-      <div class="flex justify-between items-baseline mb-6">
-        <h2 class="font-serif text-2xl font-semibold flex items-center gap-2">
-          <i data-lucide="layers" class="w-5 h-5 text-amber-800"></i> Featured Systems Projects
+    <section class="mt-12">
+      <div class="flex justify-between items-baseline mb-5">
+        <h2 class="font-serif text-2xl font-semibold flex items-center gap-2 text-slate-900">
+          <i data-lucide="layers" class="w-5 h-5 text-blue-700"></i> Featured Systems Projects
         </h2>
-        <a href="projects.html" class="text-xs font-mono text-amber-800 hover:underline flex items-center gap-1">
+        <a href="projects.html" class="text-xs font-mono text-blue-700 hover:underline flex items-center gap-1">
           View all details <i data-lucide="arrow-right" class="w-3 h-3"></i>
         </a>
       </div>
 
-      <div class="space-y-5">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
         <!-- Project 1 -->
         <a
           href="https://github.com/chalarince-pixel/MatMultOnHopperChala"
           target="_blank"
           rel="noopener noreferrer"
-          class="block p-5 rounded-lg bg-white/70 hover:bg-white border border-stone-200 hover:border-amber-700/40 transition group shadow-xs"
+          class="flex flex-col h-full p-5 rounded-xl bg-white hover:bg-slate-50/80 border border-slate-200 hover:border-blue-300 transition group shadow-xs"
         >
-          <div class="flex justify-between items-start">
-            <div>
-              <h3 class="font-semibold text-lg text-stone-900 group-hover:text-amber-900 transition flex items-center gap-2">
-                MatMultOnHopperChala
-                <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-50 group-hover:opacity-100 transition"></i>
-              </h3>
-              <p class="text-xs text-amber-800 font-mono mt-0.5">NVIDIA H100 (sm_90) GEMM Optimization & cuBLAS Benchmarks</p>
-            </div>
-            <span class="font-mono text-xs px-2 py-0.5 rounded bg-stone-100 text-stone-700 border border-stone-200">CUDA / sm_90</span>
+          <div class="flex justify-between items-start gap-2">
+            <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200">CUDA / sm_90</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-blue-700 transition shrink-0"></i>
           </div>
 
-          <p class="text-sm text-stone-600 mt-3 leading-relaxed">
-            Custom progressive GEMM kernels on Hopper architecture. Exploits asynchronous Tensor Core instructions (WGMMA), hardware-managed Tensor Memory Accelerator (TMA) for zero-overhead global-to-shared transfers, and Cluster Distributed Shared Memory (DSM).
+          <h3 class="font-semibold text-base text-slate-900 group-hover:text-blue-800 transition mt-3">
+            MatMultOnHopperChala
+          </h3>
+          <p class="text-xs text-blue-700 font-mono mt-0.5">H100 GEMM Optimization &amp; cuBLAS</p>
+
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Custom progressive GEMM kernels on Hopper exploiting WGMMA, Tensor Memory Accelerator (TMA), and Cluster Distributed Shared Memory (DSM).
           </p>
 
-          <div class="flex flex-wrap gap-2 mt-4 text-xs font-mono text-stone-600">
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">CUDA C++</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">WGMMA</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">TMA</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">DSM</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">cuBLAS Benchmarks</span>
+          <div class="flex flex-wrap gap-1.5 mt-auto pt-4 text-[11px] font-mono text-slate-600">
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">CUDA C++</span>
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">WGMMA</span>
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">TMA</span>
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">DSM</span>
           </div>
         </a>
 
@@ -338,29 +393,27 @@
           href="https://github.com/chalarince-pixel/McuDevAI"
           target="_blank"
           rel="noopener noreferrer"
-          class="block p-5 rounded-lg bg-white/70 hover:bg-white border border-stone-200 hover:border-amber-700/40 transition group shadow-xs"
+          class="flex flex-col h-full p-5 rounded-xl bg-white hover:bg-slate-50/80 border border-slate-200 hover:border-blue-300 transition group shadow-xs"
         >
-          <div class="flex justify-between items-start">
-            <div>
-              <h3 class="font-semibold text-lg text-stone-900 group-hover:text-amber-900 transition flex items-center gap-2">
-                McuDevAI
-                <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-50 group-hover:opacity-100 transition"></i>
-              </h3>
-              <p class="text-xs text-amber-800 font-mono mt-0.5">Edge AI Inference Sandbox on ESP32-S3 Microcontroller</p>
-            </div>
-            <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-emerald-200">~110 µs Latency</span>
+          <div class="flex justify-between items-start gap-2">
+            <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">~110 µs Latency</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-blue-700 transition shrink-0"></i>
           </div>
 
-          <p class="text-sm text-stone-600 mt-3 leading-relaxed">
-            End-to-end TinyML pipeline bridging PyTorch model design, ONNX export, and post-training INT8 quantization to compiled Flash C-arrays. Features hardware-accelerated execution via Espressif’s 128-bit SIMD PIE vector coprocessor (esp-nn) on FreeRTOS.
+          <h3 class="font-semibold text-base text-slate-900 group-hover:text-blue-800 transition mt-3">
+            McuDevAI
+          </h3>
+          <p class="text-xs text-blue-700 font-mono mt-0.5">Edge AI Inference on ESP32-S3</p>
+
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            End-to-end TinyML pipeline from PyTorch and ONNX to INT8 Flash C-arrays, accelerated via Espressif’s 128-bit SIMD PIE coprocessor (esp-nn).
           </p>
 
-          <div class="flex flex-wrap gap-2 mt-4 text-xs font-mono text-stone-600">
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">C++</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">ESP-IDF</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">FreeRTOS</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">TFLite Micro</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">esp-nn SIMD</span>
+          <div class="flex flex-wrap gap-1.5 mt-auto pt-4 text-[11px] font-mono text-slate-600">
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">C++</span>
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">ESP-IDF</span>
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">FreeRTOS</span>
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">esp-nn</span>
           </div>
         </a>
 
@@ -369,157 +422,159 @@
           href="https://github.com/chalarince-pixel/NeuralRenderingMPSChala"
           target="_blank"
           rel="noopener noreferrer"
-          class="block p-5 rounded-lg bg-white/70 hover:bg-white border border-stone-200 hover:border-amber-700/40 transition group shadow-xs"
+          class="flex flex-col h-full p-5 rounded-xl bg-white hover:bg-slate-50/80 border border-slate-200 hover:border-blue-300 transition group shadow-xs"
         >
-          <div class="flex justify-between items-start">
-            <div>
-              <h3 class="font-semibold text-lg text-stone-900 group-hover:text-amber-900 transition flex items-center gap-2">
-                NeuralRenderingMPSChala
-                <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-50 group-hover:opacity-100 transition"></i>
-              </h3>
-              <p class="text-xs text-amber-800 font-mono mt-0.5">Neural Radiance Fields & Stochastic SDF on Apple Silicon</p>
-            </div>
-            <span class="font-mono text-xs px-2 py-0.5 rounded bg-stone-100 text-stone-700 border border-stone-200">Apple MPS</span>
+          <div class="flex justify-between items-start gap-2">
+            <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200">Apple MPS</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-blue-700 transition shrink-0"></i>
           </div>
 
-          <p class="text-sm text-stone-600 mt-3 leading-relaxed">
-            High-performance neural rendering and signed distance field (SDF) geometry reconstruction. Features custom from-scratch LoRA adaptation, CVPR paper reproduction, and 38-camera dome Meta Multiface head reconstruction with 1-second 3D mesh extraction.
+          <h3 class="font-semibold text-base text-slate-900 group-hover:text-blue-800 transition mt-3">
+            NeuralRenderingMPSChala
+          </h3>
+          <p class="text-xs text-blue-700 font-mono mt-0.5">NeRF &amp; Stochastic SDF on Silicon</p>
+
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+            Neural rendering and SDF geometry reconstruction featuring from-scratch LoRA adaptation and 38-camera Meta Multiface head reconstruction.
           </p>
 
-          <div class="flex flex-wrap gap-2 mt-4 text-xs font-mono text-stone-600">
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">PyTorch MPS</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">NeRF / SDF</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">3D Reconstruction</span>
-            <span class="bg-stone-100 px-2 py-0.5 rounded border border-stone-200">LoRA</span>
+          <div class="flex flex-wrap gap-1.5 mt-auto pt-4 text-[11px] font-mono text-slate-600">
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">PyTorch MPS</span>
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">NeRF / SDF</span>
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">3D Recon</span>
+            <span class="bg-slate-50 px-2 py-0.5 rounded border border-slate-200">LoRA</span>
           </div>
         </a>
       </div>
     </section>
 
-    <!-- Academia & Prior Research -->
-    <section class="mt-14 pt-8 border-t border-stone-200/80">
-      <div class="mb-5">
-        <h2 class="font-serif text-2xl font-semibold flex items-center gap-2">
-          <i data-lucide="book-open" class="w-5 h-5 text-amber-800"></i> Academia &amp; Prior Research
-        </h2>
-        <p class="text-xs text-stone-500 mt-1 leading-relaxed">
-          Post-graduate research and earlier academic work in GPU-accelerated simulation, numerical modeling (FEA), and experimental flow analysis prior to focusing on AI systems.
-        </p>
-      </div>
+    <!-- Bottom 2-Column Split: Academia & Principles -->
+    <section class="mt-14 pt-10 border-t border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <!-- Academia & Prior Research -->
+      <div class="lg:col-span-7">
+        <div class="mb-5">
+          <h2 class="font-serif text-2xl font-semibold flex items-center gap-2 text-slate-900">
+            <i data-lucide="book-open" class="w-5 h-5 text-blue-700"></i> Academia &amp; Prior Research
+          </h2>
+          <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+            Post-graduate research and earlier academic work in GPU-accelerated simulation, numerical modeling (FEA), and experimental flow analysis prior to focusing on AI systems.
+          </p>
+        </div>
 
-      <!-- Continental Automotive R&D Research Internship -->
-      <div class="p-4 mb-5 rounded-lg bg-white/60 border border-stone-200/80 shadow-xs space-y-2">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-          <div>
-            <h3 class="text-sm font-semibold text-stone-900">Post Graduate Research Intern</h3>
-            <p class="text-xs font-mono text-amber-800 mt-0.5">Continental Automotive R&amp;D · Bengaluru, India</p>
+        <!-- Continental Automotive R&D Research Internship -->
+        <div class="p-4 mb-4 rounded-xl bg-slate-50/70 border border-slate-200 space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-semibold text-slate-900">Post Graduate Research Intern</h3>
+              <p class="text-xs font-mono text-blue-700 mt-0.5">Continental Automotive R&amp;D · Bengaluru, India</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0 opacity-85" title="Continental Automotive R&amp;D">
+              <img
+                src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/continental.svg"
+                alt="Continental"
+                class="h-4 w-4"
+                onerror="this.style.display='none'"
+              />
+              <span class="text-xs font-semibold tracking-tight text-slate-800">Continental</span>
+            </div>
           </div>
-          <div class="flex items-center gap-1.5 shrink-0 opacity-85" title="Continental Automotive R&amp;D">
-            <img
-              src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/continental.svg"
-              alt="Continental"
-              class="h-4 w-4"
-              onerror="this.style.display='none'"
-            />
-            <span class="text-xs font-semibold tracking-tight text-stone-800">Continental</span>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Design and development of simulation software solvers using GPUs.
+          </p>
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <a
+              href="https://www.sciencedirect.com/science/article/abs/pii/S0301932217304986"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1 font-mono text-[11px] px-2 py-0.5 rounded bg-white text-slate-700 border border-slate-200 hover:border-blue-300 hover:text-blue-800 transition"
+            >
+              International Journal of Multiphase Flow
+              <i data-lucide="arrow-up-right" class="w-3 h-3 opacity-60"></i>
+            </a>
+            <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-white text-slate-600 border border-slate-200">GPU Solvers</span>
           </div>
         </div>
-        <p class="text-xs text-stone-600 leading-relaxed">
-          Design and development of simulation software solvers using GPUs.
-        </p>
-        <div class="flex flex-wrap items-center gap-2 pt-1">
+
+        <div class="divide-y divide-slate-200">
           <a
-            href="https://www.sciencedirect.com/science/article/abs/pii/S0301932217304986"
+            href="https://link.springer.com/chapter/10.1007/978-3-319-02913-9_100"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1 font-mono text-[11px] px-2 py-0.5 rounded bg-stone-100 text-stone-700 border border-stone-200 hover:border-amber-700/40 hover:text-amber-900 transition"
+            class="flex items-start justify-between gap-4 py-3.5 group"
           >
-            International Journal of Multiphase Flow
-            <i data-lucide="arrow-up-right" class="w-3 h-3 opacity-60"></i>
+            <div class="flex items-start gap-3">
+              <span class="font-mono text-xs text-blue-700 mt-0.5 font-bold">01.</span>
+              <div>
+                <div class="text-sm font-medium text-slate-900 group-hover:text-blue-800 transition">
+                  <span>A study of mechanical behavior of an encapsulated stent design using finite element analysis</span>
+                  <i data-lucide="arrow-up-right" class="inline-block w-3.5 h-3.5 ml-1 align-text-bottom opacity-40 group-hover:opacity-100 transition"></i>
+                </div>
+                <p class="text-xs font-mono text-slate-500 mt-0.5">IFMBE Proceedings · ICBME 2013 · Finite Element Analysis</p>
+              </div>
+            </div>
+            <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-slate-50 text-slate-600 border border-slate-200 shrink-0">Springer</span>
           </a>
-          <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-stone-100 text-stone-600 border border-stone-200">GPU Solvers</span>
+
+          <a
+            href="https://www.academia.edu/4069569/Experiment_Design_for_performing_Flow_Analyses_Tests_on_an_Endovascular_Stent_Graft_Prototype"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-start justify-between gap-4 py-3.5 group"
+          >
+            <div class="flex items-start gap-3">
+              <span class="font-mono text-xs text-blue-700 mt-0.5 font-bold">02.</span>
+              <div>
+                <div class="text-sm font-medium text-slate-900 group-hover:text-blue-800 transition">
+                  <span>Experiment Design for performing Flow Analyses Tests on an Endovascular Stent Graft Prototype</span>
+                  <i data-lucide="arrow-up-right" class="inline-block w-3.5 h-3.5 ml-1 align-text-bottom opacity-40 group-hover:opacity-100 transition"></i>
+                </div>
+                <p class="text-xs font-mono text-slate-500 mt-0.5">Experimental Test Design &amp; Flow Analysis</p>
+              </div>
+            </div>
+            <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-slate-50 text-slate-600 border border-slate-200 shrink-0">Academia.edu</span>
+          </a>
         </div>
       </div>
 
-      <div class="divide-y divide-stone-200/70">
-        <a
-          href="https://link.springer.com/chapter/10.1007/978-3-319-02913-9_100"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="flex items-start justify-between gap-4 py-3.5 group"
-        >
-          <div class="flex items-start gap-3">
-            <span class="font-mono text-xs text-amber-800 mt-0.5 font-bold">01.</span>
+      <!-- Engineering Principles -->
+      <div class="lg:col-span-5 lg:border-l lg:border-slate-200 lg:pl-10">
+        <h2 class="font-serif text-2xl font-semibold mb-5 flex items-center gap-2 text-slate-900">
+          <i data-lucide="terminal" class="w-5 h-5 text-blue-700"></i> Engineering Principles
+        </h2>
+
+        <div class="space-y-5 text-sm text-slate-700 leading-relaxed">
+          <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50/70 border border-slate-200">
+            <span class="font-mono text-xs text-blue-700 mt-0.5 font-bold">01.</span>
             <div>
-              <div class="text-sm font-medium text-stone-900 group-hover:text-amber-900 transition flex items-center gap-1.5">
-                <span>A study of mechanical behavior of an encapsulated stent design using finite element analysis</span>
-                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 shrink-0 opacity-40 group-hover:opacity-100 transition"></i>
-              </div>
-              <p class="text-xs font-mono text-stone-500 mt-0.5">IFMBE Proceedings · ICBME 2013 · Finite Element Analysis</p>
+              <div class="font-semibold text-slate-900 mb-1">Respect the Hardware</div>
+              Software abstractions shouldn't mask memory hierarchies. Peak throughput comes from aligning data paths to cache line widths, vector lanes, and tensor cores.
             </div>
           </div>
-          <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-stone-100 text-stone-600 border border-stone-200 shrink-0">Springer</span>
-        </a>
 
-        <a
-          href="https://www.academia.edu/4069569/Experiment_Design_for_performing_Flow_Analyses_Tests_on_an_Endovascular_Stent_Graft_Prototype"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="flex items-start justify-between gap-4 py-3.5 group"
-        >
-          <div class="flex items-start gap-3">
-            <span class="font-mono text-xs text-amber-800 mt-0.5 font-bold">02.</span>
+          <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50/70 border border-slate-200">
+            <span class="font-mono text-xs text-blue-700 mt-0.5 font-bold">02.</span>
             <div>
-              <div class="text-sm font-medium text-stone-900 group-hover:text-amber-900 transition flex items-center gap-1.5">
-                <span>Experiment Design for performing Flow Analyses Tests on an Endovascular Stent Graft Prototype</span>
-                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 shrink-0 opacity-40 group-hover:opacity-100 transition"></i>
-              </div>
-              <p class="text-xs font-mono text-stone-500 mt-0.5">Experimental Test Design &amp; Flow Analysis</p>
+              <div class="font-semibold text-slate-900 mb-1">Measure, Don't Guess</div>
+              Profiling drives optimization. Performance claims must be verified via roofline models, cycle counters, NCU/Nsight metrics, and memory bandwidth utilization.
             </div>
           </div>
-          <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-stone-100 text-stone-600 border border-stone-200 shrink-0">Academia.edu</span>
-        </a>
-      </div>
-    </section>
 
-    <!-- Engineering Principles / Notes -->
-    <section class="mt-14 pt-8 border-t border-stone-200/80">
-      <h2 class="font-serif text-2xl font-semibold mb-5 flex items-center gap-2">
-        <i data-lucide="terminal" class="w-5 h-5 text-amber-800"></i> Engineering Principles
-      </h2>
-
-      <div class="space-y-4 text-sm text-stone-700 leading-relaxed">
-        <div class="flex items-start gap-3">
-          <span class="font-mono text-xs text-amber-800 mt-0.5 font-bold">01.</span>
-          <div>
-            <span class="font-semibold text-stone-900">Respect the Hardware:</span>
-            Software abstractions shouldn't mask memory hierarchies. Peak throughput comes from aligning data paths to cache line widths, vector lanes, and tensor cores.
-          </div>
-        </div>
-
-        <div class="flex items-start gap-3">
-          <span class="font-mono text-xs text-amber-800 mt-0.5 font-bold">02.</span>
-          <div>
-            <span class="font-semibold text-stone-900">Measure, Don't Guess:</span>
-            Profiling drives optimization. Performance claims must be verified via roofline models, cycle counters, NCU/Nsight metrics, and memory bandwidth utilization.
-          </div>
-        </div>
-
-        <div class="flex items-start gap-3">
-          <span class="font-mono text-xs text-amber-800 mt-0.5 font-bold">03.</span>
-          <div>
-            <span class="font-semibold text-stone-900">Zero-Waste Architecture:</span>
-            From embedded SRAM to datacenter HBM3, memory allocation and kernel launches should have zero runtime fluff.
+          <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50/70 border border-slate-200">
+            <span class="font-mono text-xs text-blue-700 mt-0.5 font-bold">03.</span>
+            <div>
+              <div class="font-semibold text-slate-900 mb-1">Zero-Waste Architecture</div>
+              From embedded SRAM to datacenter HBM3, memory allocation and kernel launches should have zero runtime fluff.
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Footer -->
-    <footer class="mt-16 pt-6 border-t border-stone-200 flex flex-col sm:flex-row justify-between items-center text-xs text-stone-500 font-mono gap-2">
+    <footer class="mt-16 pt-6 border-t border-slate-200 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 font-mono gap-2">
       <div>© 2026 Rince Jose. All rights reserved.</div>
       <div class="flex items-center gap-3">
-        <a href="https://github.com/chalarince-pixel/chalarince-pixel.github.io" class="hover:text-amber-800 transition">Source Code</a>
+        <a href="https://github.com/chalarince-pixel/chalarince-pixel.github.io" class="hover:text-blue-700 transition">Source Code</a>
         <span>•</span>
         <span>Hosted on GitHub Pages</span>
       </div>
