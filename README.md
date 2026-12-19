@@ -1,6 +1,6 @@
 # chalarince-pixel.github.io
 
-Source code for Chala Rince's personal developer website and systems portfolio, hosted on GitHub Pages:
+Source code for Rince Jose's personal developer website and systems portfolio, hosted on GitHub Pages:
 **[chalarince-pixel.github.io](https://chalarince-pixel.github.io)**
 
 ## Tech Stack
